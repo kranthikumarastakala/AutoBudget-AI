@@ -1,0 +1,130 @@
+# .gitignore - AutoBudget AI
+
+## Build & Compilation
+bin/
+obj/
+dist/
+build/
+.build/
+*.o
+*.a
+*.so
+*.dylib
+
+## IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.user
+*.userprefs
+*.suo
+*.sln.iml
+.settings/
+.classpath
+.project
+
+## Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+.npm/
+Gemfile.lock
+
+## Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.production
+secrets/
+*.pem
+*.key
+*.crt
+
+## Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+## Coverage
+coverage/
+.nyc_output/
+*.lcov
+TestResults/
+
+## Local development
+.next/
+out/
+.nuxt/
+.cache/
+.parcel-cache
+.eslintcache
+
+## Database
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.sqlite
+*.sqlite3
+
+## Docker
+docker-compose.override.yml
+
+## OS
+.DS_Store
+.thumbs.db
+desktop.ini
+
+## Temporary files
+*.tmp
+tmp/
+temp/
+*.bak
+*.swp
+
+## Node/Webpack
+dist/
+.cache/
+.parcel-cache/
+
+## Production build
+build/
+.next/production
+
+## Testing
+coverage/
+.nyc_output/
+junit.xml
+
+## IDE specific
+jsconfig.json.user
+launch.json
+.vscode/settings.json
+
+## Miscellaneous
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+## NuGet
+.nuget/NuGet.Config
+.nuget/packages/
+.nuget/*/packages/
+nuget.msbuild.props
+nuget.msbuild.targets
+
+## Entity Framework
+src/**/Migrations/
+!src/**/Migrations/.gitkeep
+
+## Local npm dependencies
+pnpm-lock.yaml

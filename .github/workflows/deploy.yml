@@ -1,0 +1,31 @@
+name: Deploy to Production
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Deploy to Azure
+        env:
+          AZURE_SUBSCRIPTION_ID: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+          AZURE_RESOURCE_GROUP: ${{ secrets.AZURE_RESOURCE_GROUP }}
+          AZURE_APP_SERVICE: ${{ secrets.AZURE_APP_SERVICE }}
+        run: |
+          echo "Deploying to Azure..."
+          # Add deployment commands here
+
+      - name: Run Smoke Tests
+        run: |
+          curl -f http://localhost:5000/api/health/check || exit 1
+          curl -f http://localhost:3000 || exit 1
+
+      - name: Notify Deployment
+        if: success()
+        run: echo "Deployment successful!"

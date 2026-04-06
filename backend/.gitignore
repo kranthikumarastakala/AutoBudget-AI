@@ -1,0 +1,56 @@
+# Logs and build artifacts
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.userprefs
+*.suo
+
+# Visual Studio cache/options
+.vs/
+
+# Entity Framework migrations backup
+*.bak
+
+# Database files
+*.mdf
+*.ldf
+*.ndf
+
+# Logs
+logs/
+*.log
+Logs/
+
+# Local environment files
+.env
+.env.local
+*.env.*.local
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Build output
+dist/
+build/
+
+# Test results
+TestResults/
+.coverage
+
+# Application specific
+appsettings.Production.json
+appsettings.*.secret.json
